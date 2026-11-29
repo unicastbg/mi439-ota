@@ -1,3 +1,13 @@
 {
-  "response": []
+  "response": [
+    {
+      "datetime": 1795887945,
+      "filename": "lineage-22.2-20261128-UNOFFICIAL-Mi439-ksu-test.zip",
+      "id": "884c4f50b810bfaee580f2f839b8cd35a70511b461ad20e59173cbc9b9440f93",
+      "romtype": "UNOFFICIAL",
+      "size": 1151512381,
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-22.2-20261128-ksu-test/lineage-22.2-20261128-UNOFFICIAL-Mi439-ksu-test.zip",
+      "version": "22.2"
+    }
+  ]
 }
