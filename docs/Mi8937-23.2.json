@@ -1,12 +1,12 @@
 [
   {
-    "datetime": 1795805377,
+    "datetime": 1796504071,
     "files": [
       {
-        "filename": "lineage-23.2-20261127-UNOFFICIAL-Mi8937.zip",
-        "sha256": "350bfbf42d9d9b2614cd6daa13d50d0cdbdfdde010525af1f8aa9c838cc3824a",
-        "size": 1109468537,
-        "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261127/lineage-23.2-20261127-UNOFFICIAL-Mi8937.zip",
+        "filename": "lineage-23.2-20261205-UNOFFICIAL-Mi8937.zip",
+        "sha256": "7667a27a4bca8021a127e7f1fad7df75cba4dc2f53c27ce1132ffd2f392fb768",
+        "size": 1109577218,
+        "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261205/lineage-23.2-20261205-UNOFFICIAL-Mi8937.zip",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 36,
         "ota_property_files": "metadata:69:335,metadata.pb:472:233                 "
@@ -14,6 +14,6 @@
     ],
     "type": "UNOFFICIAL",
     "version": "23.2",
-    "release_notes": "Kernel memory-management changes to address random reboots. Android System WebView updated to 158.0.8127.92."
+    "release_notes": "Updates the recovery handoff and adds the Quick fixes tab in Updater. Includes the upstream expanded volume panel fix and retains the kernel reboot fix."
   }
 ]
