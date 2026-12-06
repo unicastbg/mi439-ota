@@ -90,24 +90,24 @@
       "build": "23.2-20261205-UNOFFICIAL-Mi8937",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 5,
-      "title": "Updater v5",
-      "description": "Adds support for future Calculator and Recorder updates and shows Retry when the Quick Fixes check fails.",
+      "versionCode": 6,
+      "title": "Updater v6",
+      "description": "Expands Quick Fix support to 27 bundled system apps.",
       "size": 5876404,
-      "sha256": "32c35916821be236de456c2d833018c459838f8b24ffde8593f4b04315dadbab",
-      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261205/Updater-Mi8937-23.2-v5.apk"
+      "sha256": "4cbf53d35a6b4e4bedf5c4b9f312b21d3a47f29f6bf9e1e7a51d9728b128345e",
+      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261205/Updater-Mi8937-23.2-v6.apk"
     },
     {
       "device": "santoni",
       "build": "23.2-20261205-UNOFFICIAL-Mi8937",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 5,
-      "title": "Updater v5",
-      "description": "Adds support for future Calculator and Recorder updates and shows Retry when the Quick Fixes check fails.",
+      "versionCode": 6,
+      "title": "Updater v6",
+      "description": "Expands Quick Fix support to 27 bundled system apps.",
       "size": 5876404,
-      "sha256": "32c35916821be236de456c2d833018c459838f8b24ffde8593f4b04315dadbab",
-      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261205/Updater-Mi8937-23.2-v5.apk"
+      "sha256": "4cbf53d35a6b4e4bedf5c4b9f312b21d3a47f29f6bf9e1e7a51d9728b128345e",
+      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261205/Updater-Mi8937-23.2-v6.apk"
     }
   ]
 }
