@@ -84,6 +84,30 @@
       "size": 11680614,
       "sha256": "c490db2e31060f24ce78b0198d42cbf654cbe3573acc2ad5699384c1a159e4f6",
       "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-22.2-20261203-quickfix-preview/LineageOS-Updater-5-Quick-Fixes-Mi439-22.2.apk"
+    },
+    {
+      "device": "Mi8937",
+      "build": "23.2-20261205-UNOFFICIAL-Mi8937",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 5,
+      "title": "Updater v5",
+      "description": "Adds support for future Calculator and Recorder updates and shows Retry when the Quick Fixes check fails.",
+      "size": 5876404,
+      "sha256": "32c35916821be236de456c2d833018c459838f8b24ffde8593f4b04315dadbab",
+      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261205/Updater-Mi8937-23.2-v5.apk"
+    },
+    {
+      "device": "santoni",
+      "build": "23.2-20261205-UNOFFICIAL-Mi8937",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 5,
+      "title": "Updater v5",
+      "description": "Adds support for future Calculator and Recorder updates and shows Retry when the Quick Fixes check fails.",
+      "size": 5876404,
+      "sha256": "32c35916821be236de456c2d833018c459838f8b24ffde8593f4b04315dadbab",
+      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261205/Updater-Mi8937-23.2-v5.apk"
     }
   ]
 }
