@@ -108,6 +108,30 @@
       "size": 5876404,
       "sha256": "4cbf53d35a6b4e4bedf5c4b9f312b21d3a47f29f6bf9e1e7a51d9728b128345e",
       "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261205/Updater-Mi8937-23.2-v6.apk"
+    },
+    {
+      "device": "Mi8937",
+      "build": "23.2-20261208-UNOFFICIAL-Mi8937",
+      "sdk": 36,
+      "package": "com.android.calculator2",
+      "versionCode": 37,
+      "title": "Calculator Quick Fix test",
+      "description": "Tests installing an app update through Quick Fixes. Calculator’s features are unchanged.",
+      "size": 4897439,
+      "sha256": "1671b7dce56534a7223f986f7af39e9e528e20b82d412d3ec1899762dc9cb60e",
+      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261208/Calculator-Mi8937-23.2-quick-fix-test-v37.apk"
+    },
+    {
+      "device": "santoni",
+      "build": "23.2-20261208-UNOFFICIAL-Mi8937",
+      "sdk": 36,
+      "package": "com.android.calculator2",
+      "versionCode": 37,
+      "title": "Calculator Quick Fix test",
+      "description": "Tests installing an app update through Quick Fixes. Calculator’s features are unchanged.",
+      "size": 4897439,
+      "sha256": "1671b7dce56534a7223f986f7af39e9e528e20b82d412d3ec1899762dc9cb60e",
+      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261208/Calculator-Mi8937-23.2-quick-fix-test-v37.apk"
     }
   ]
 }
