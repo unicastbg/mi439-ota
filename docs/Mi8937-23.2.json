@@ -1,19 +1,19 @@
 [
   {
-    "datetime": 1796504071,
+    "datetime": 1796762882,
     "files": [
       {
-        "filename": "lineage-23.2-20261205-UNOFFICIAL-Mi8937.zip",
-        "sha256": "7667a27a4bca8021a127e7f1fad7df75cba4dc2f53c27ce1132ffd2f392fb768",
-        "size": 1109577218,
-        "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261205/lineage-23.2-20261205-UNOFFICIAL-Mi8937.zip",
-        "os_patch_level": "2026-11-01",
+        "filename": "lineage-23.2-20261208-UNOFFICIAL-Mi8937.zip",
+        "sha256": "62ccc63a7d4cc94e7e7ba092d8b4c388fc829928de83841d0108d5ee95082c5b",
+        "size": 1109654030,
+        "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261208/lineage-23.2-20261208-UNOFFICIAL-Mi8937.zip",
+        "os_patch_level": "2026-12-01",
         "os_sdk_level": 36,
         "ota_property_files": "metadata:69:335,metadata.pb:472:233                 "
       }
     ],
     "type": "UNOFFICIAL",
     "version": "23.2",
-    "release_notes": "Updates the recovery handoff and adds the Quick fixes tab in Updater. Includes the upstream expanded volume panel fix and retains the kernel reboot fix."
+    "release_notes": "December 1, 2026 Android security patches and app icons in Quick Fixes."
   }
 ]
