@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1796288899,
-      "filename": "lineage-22.2-20261203-UNOFFICIAL-Mi439.zip",
-      "id": "72f2c71fe1225054a58fa25e498e5e2afa81f67ef94daff51a7bdb9f579be804",
+      "datetime": 1796758505,
+      "filename": "lineage-22.2-20261208-UNOFFICIAL-Mi439.zip",
+      "id": "45e0aa28dfd727f206a211500ccd1e42072a72bfecb1d096e3e41ef173be230e",
       "romtype": "UNOFFICIAL",
-      "size": 1151937731,
-      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-22.2-20261203/lineage-22.2-20261203-UNOFFICIAL-Mi439.zip",
+      "size": 1152423659,
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-22.2-20261208/lineage-22.2-20261208-UNOFFICIAL-Mi439.zip",
       "version": "22.2"
     }
   ]
