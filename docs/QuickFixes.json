@@ -408,6 +408,90 @@
       "size": 5880500,
       "sha256": "9b528ccf7163ff166ef9b9cdfc1b99f26527f974c22dc8b3b339cc3d3ecb165e",
       "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261208/Updater-Mi8937-23.2-v8.apk"
+    },
+    {
+      "device": "pine",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 8,
+      "title": "Updater with Quick Fix notifications",
+      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "size": 5880500,
+      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+    },
+    {
+      "device": "olive",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 8,
+      "title": "Updater with Quick Fix notifications",
+      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "size": 5880500,
+      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+    },
+    {
+      "device": "olivelite",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 8,
+      "title": "Updater with Quick Fix notifications",
+      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "size": 5880500,
+      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+    },
+    {
+      "device": "olivewood",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 8,
+      "title": "Updater with Quick Fix notifications",
+      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "size": 5880500,
+      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+    },
+    {
+      "device": "olives",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 8,
+      "title": "Updater with Quick Fix notifications",
+      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "size": 5880500,
+      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+    },
+    {
+      "device": "mi439",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 8,
+      "title": "Updater with Quick Fix notifications",
+      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "size": 5880500,
+      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+    },
+    {
+      "device": "Mi439",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 8,
+      "title": "Updater with Quick Fix notifications",
+      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "size": 5880500,
+      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
     }
   ]
 }
