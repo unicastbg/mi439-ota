@@ -216,6 +216,90 @@
       "size": 4832615,
       "sha256": "d479be2ca43d9d6cd01e6a07fc32451836f7696c9d76f1e1846a90b344afe6fc",
       "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-22.2-20261208/Calculator-Mi439-22.2-quick-fix-test-v36.apk"
+    },
+    {
+      "device": "pine",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "com.android.calculator2",
+      "versionCode": 37,
+      "title": "Calculator Quick Fix test",
+      "description": "Tests installing an app update through Quick Fixes. Calculator’s features are unchanged.",
+      "size": 4897439,
+      "sha256": "74b4ce33be6502a3eb51906983af05f2b201293e6efaf9a65a5b5c0e41437032",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Calculator-Mi439-23.2-quick-fix-test-v37.apk"
+    },
+    {
+      "device": "olive",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "com.android.calculator2",
+      "versionCode": 37,
+      "title": "Calculator Quick Fix test",
+      "description": "Tests installing an app update through Quick Fixes. Calculator’s features are unchanged.",
+      "size": 4897439,
+      "sha256": "74b4ce33be6502a3eb51906983af05f2b201293e6efaf9a65a5b5c0e41437032",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Calculator-Mi439-23.2-quick-fix-test-v37.apk"
+    },
+    {
+      "device": "olivelite",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "com.android.calculator2",
+      "versionCode": 37,
+      "title": "Calculator Quick Fix test",
+      "description": "Tests installing an app update through Quick Fixes. Calculator’s features are unchanged.",
+      "size": 4897439,
+      "sha256": "74b4ce33be6502a3eb51906983af05f2b201293e6efaf9a65a5b5c0e41437032",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Calculator-Mi439-23.2-quick-fix-test-v37.apk"
+    },
+    {
+      "device": "olivewood",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "com.android.calculator2",
+      "versionCode": 37,
+      "title": "Calculator Quick Fix test",
+      "description": "Tests installing an app update through Quick Fixes. Calculator’s features are unchanged.",
+      "size": 4897439,
+      "sha256": "74b4ce33be6502a3eb51906983af05f2b201293e6efaf9a65a5b5c0e41437032",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Calculator-Mi439-23.2-quick-fix-test-v37.apk"
+    },
+    {
+      "device": "olives",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "com.android.calculator2",
+      "versionCode": 37,
+      "title": "Calculator Quick Fix test",
+      "description": "Tests installing an app update through Quick Fixes. Calculator’s features are unchanged.",
+      "size": 4897439,
+      "sha256": "74b4ce33be6502a3eb51906983af05f2b201293e6efaf9a65a5b5c0e41437032",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Calculator-Mi439-23.2-quick-fix-test-v37.apk"
+    },
+    {
+      "device": "mi439",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "com.android.calculator2",
+      "versionCode": 37,
+      "title": "Calculator Quick Fix test",
+      "description": "Tests installing an app update through Quick Fixes. Calculator’s features are unchanged.",
+      "size": 4897439,
+      "sha256": "74b4ce33be6502a3eb51906983af05f2b201293e6efaf9a65a5b5c0e41437032",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Calculator-Mi439-23.2-quick-fix-test-v37.apk"
+    },
+    {
+      "device": "Mi439",
+      "build": "23.2-20261208-UNOFFICIAL-Mi439",
+      "sdk": 36,
+      "package": "com.android.calculator2",
+      "versionCode": 37,
+      "title": "Calculator Quick Fix test",
+      "description": "Tests installing an app update through Quick Fixes. Calculator’s features are unchanged.",
+      "size": 4897439,
+      "sha256": "74b4ce33be6502a3eb51906983af05f2b201293e6efaf9a65a5b5c0e41437032",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Calculator-Mi439-23.2-quick-fix-test-v37.apk"
     }
   ]
 }
