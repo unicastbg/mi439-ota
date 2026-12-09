@@ -384,6 +384,30 @@
       "size": 11688806,
       "sha256": "a7c85073e78c8023ce3b68e2d7f3fa801c466b1d91814d027907c18eecf5834a",
       "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-22.2-20261208/Updater-Mi439-22.2-v7.apk"
+    },
+    {
+      "device": "Mi8937",
+      "build": "23.2-20261208-UNOFFICIAL-Mi8937",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 8,
+      "title": "Updater with Quick Fix notifications",
+      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "size": 5880500,
+      "sha256": "9b528ccf7163ff166ef9b9cdfc1b99f26527f974c22dc8b3b339cc3d3ecb165e",
+      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261208/Updater-Mi8937-23.2-v8.apk"
+    },
+    {
+      "device": "santoni",
+      "build": "23.2-20261208-UNOFFICIAL-Mi8937",
+      "sdk": 36,
+      "package": "org.lineageos.updater",
+      "versionCode": 8,
+      "title": "Updater with Quick Fix notifications",
+      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "size": 5880500,
+      "sha256": "9b528ccf7163ff166ef9b9cdfc1b99f26527f974c22dc8b3b339cc3d3ecb165e",
+      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261208/Updater-Mi8937-23.2-v8.apk"
     }
   ]
 }
