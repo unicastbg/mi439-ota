@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "datetime": 1796767834,
+    "files": [
+      {
+        "filename": "lineage-23.2-20261208-UNOFFICIAL-Mi439.zip",
+        "sha256": "5acc5a46a88a1f62d1c5d159af15b85d39594a27c9bb1dbd7304b507d83b0338",
+        "size": 1223342411,
+        "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/lineage-23.2-20261208-UNOFFICIAL-Mi439.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 36,
+        "ota_property_files": "metadata:69:369,metadata.pb:506:294                 "
+      }
+    ],
+    "type": "UNOFFICIAL",
+    "version": "23.2",
+    "release_notes": "December 1, 2026 Android security patches and app icons in Quick Fixes."
+  }
+]
