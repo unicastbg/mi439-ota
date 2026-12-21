@@ -390,24 +390,24 @@
       "build": "23.2-20261208-UNOFFICIAL-Mi8937",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 8,
-      "title": "Updater with Quick Fix notifications",
-      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "versionCode": 9,
+      "title": "Updater with WebView support",
+      "description": "Install this update, then reopen Quick Fixes to get Android System WebView 159.",
       "size": 5880500,
-      "sha256": "9b528ccf7163ff166ef9b9cdfc1b99f26527f974c22dc8b3b339cc3d3ecb165e",
-      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261208/Updater-Mi8937-23.2-v8.apk"
+      "sha256": "3d0fba61d67cb4f65a2b15465209a1eb02266a14af55c17ab7af4cb7076b564a",
+      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261208/Updater-Mi8937-23.2-v9.apk"
     },
     {
       "device": "santoni",
       "build": "23.2-20261208-UNOFFICIAL-Mi8937",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 8,
-      "title": "Updater with Quick Fix notifications",
-      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "versionCode": 9,
+      "title": "Updater with WebView support",
+      "description": "Install this update, then reopen Quick Fixes to get Android System WebView 159.",
       "size": 5880500,
-      "sha256": "9b528ccf7163ff166ef9b9cdfc1b99f26527f974c22dc8b3b339cc3d3ecb165e",
-      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261208/Updater-Mi8937-23.2-v8.apk"
+      "sha256": "3d0fba61d67cb4f65a2b15465209a1eb02266a14af55c17ab7af4cb7076b564a",
+      "url": "https://github.com/unicastbg/mi8937-builds/releases/download/mi8937-23.2-20261208/Updater-Mi8937-23.2-v9.apk"
     },
     {
       "device": "pine",
