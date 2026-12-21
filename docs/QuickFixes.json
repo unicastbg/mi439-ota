@@ -414,84 +414,84 @@
       "build": "23.2-20261208-UNOFFICIAL-Mi439",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 8,
-      "title": "Updater with Quick Fix notifications",
-      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "versionCode": 9,
+      "title": "Updater with WebView support",
+      "description": "Install this update, then reopen Quick Fixes to get Android System WebView 159.",
       "size": 5880500,
-      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
-      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+      "sha256": "3d332b0a06983ef3f5115144208e0cfd1f636024a92a61580fa3b69d43b11e73",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v9.apk"
     },
     {
       "device": "olive",
       "build": "23.2-20261208-UNOFFICIAL-Mi439",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 8,
-      "title": "Updater with Quick Fix notifications",
-      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "versionCode": 9,
+      "title": "Updater with WebView support",
+      "description": "Install this update, then reopen Quick Fixes to get Android System WebView 159.",
       "size": 5880500,
-      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
-      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+      "sha256": "3d332b0a06983ef3f5115144208e0cfd1f636024a92a61580fa3b69d43b11e73",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v9.apk"
     },
     {
       "device": "olivelite",
       "build": "23.2-20261208-UNOFFICIAL-Mi439",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 8,
-      "title": "Updater with Quick Fix notifications",
-      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "versionCode": 9,
+      "title": "Updater with WebView support",
+      "description": "Install this update, then reopen Quick Fixes to get Android System WebView 159.",
       "size": 5880500,
-      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
-      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+      "sha256": "3d332b0a06983ef3f5115144208e0cfd1f636024a92a61580fa3b69d43b11e73",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v9.apk"
     },
     {
       "device": "olivewood",
       "build": "23.2-20261208-UNOFFICIAL-Mi439",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 8,
-      "title": "Updater with Quick Fix notifications",
-      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "versionCode": 9,
+      "title": "Updater with WebView support",
+      "description": "Install this update, then reopen Quick Fixes to get Android System WebView 159.",
       "size": 5880500,
-      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
-      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+      "sha256": "3d332b0a06983ef3f5115144208e0cfd1f636024a92a61580fa3b69d43b11e73",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v9.apk"
     },
     {
       "device": "olives",
       "build": "23.2-20261208-UNOFFICIAL-Mi439",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 8,
-      "title": "Updater with Quick Fix notifications",
-      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "versionCode": 9,
+      "title": "Updater with WebView support",
+      "description": "Install this update, then reopen Quick Fixes to get Android System WebView 159.",
       "size": 5880500,
-      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
-      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+      "sha256": "3d332b0a06983ef3f5115144208e0cfd1f636024a92a61580fa3b69d43b11e73",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v9.apk"
     },
     {
       "device": "mi439",
       "build": "23.2-20261208-UNOFFICIAL-Mi439",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 8,
-      "title": "Updater with Quick Fix notifications",
-      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "versionCode": 9,
+      "title": "Updater with WebView support",
+      "description": "Install this update, then reopen Quick Fixes to get Android System WebView 159.",
       "size": 5880500,
-      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
-      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+      "sha256": "3d332b0a06983ef3f5115144208e0cfd1f636024a92a61580fa3b69d43b11e73",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v9.apk"
     },
     {
       "device": "Mi439",
       "build": "23.2-20261208-UNOFFICIAL-Mi439",
       "sdk": 36,
       "package": "org.lineageos.updater",
-      "versionCode": 8,
-      "title": "Updater with Quick Fix notifications",
-      "description": "Alerts you when a new Quick Fix is available. Tap the notification to open Quick Fixes.",
+      "versionCode": 9,
+      "title": "Updater with WebView support",
+      "description": "Install this update, then reopen Quick Fixes to get Android System WebView 159.",
       "size": 5880500,
-      "sha256": "d3d0674d0c6de8af11bcb5f67732ea8b0b8164077c955f0a171e27eedb0d559f",
-      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v8.apk"
+      "sha256": "3d332b0a06983ef3f5115144208e0cfd1f636024a92a61580fa3b69d43b11e73",
+      "url": "https://github.com/unicastbg/mi439-builds/releases/download/mi439-23.2-20261208/Updater-Mi439-23.2-v9.apk"
     }
   ]
 }
